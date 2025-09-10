@@ -45,6 +45,10 @@ class Pointer {
   }
 
   convertEvent(e) {
+    if (e.target.closest('.lil-gui')) {
+        return {x: 0, y: 0};
+    }
+    
     e.preventDefault();
     e.stopPropagation();
 
